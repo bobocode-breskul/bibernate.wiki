@@ -4,7 +4,7 @@ A connection pool is a cache of database connections maintained so that the conn
 ## Сonfiguration
 To configure the connection pool for your application, you need to specify the type of connection pool you wish to use by setting the bibernate.datasource.type property in your application.properties file. This property determines which connection pool implementation will be utilized by your application.
 
-#### Available Options
+#### Supported Connection Pools
 * **HikariCP**: Renowned for its high performance and reliability, HikariCP is a lightweight JDBC connection pool. It emphasizes simplicity and speed, offering significant performance benefits over its competitors, including faster connection acquisition times and lower overhead in managing connections.
 
 * **Apache Commons DBCP**: Apache DBCP provides database connection pooling services as part of the Apache Commons project. It's known for its configurability and robust feature set, including connection testing, validation, and configuration options for managing how connections are created and managed.

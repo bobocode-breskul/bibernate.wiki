@@ -4,25 +4,29 @@ SQL supports "select" queries. To use this feature, you need to call the execute
 
 Code examples:
 
-`List<Photo> photos = session.executeNativeQuery("select * from photo", Photo.class);`
+```java 
+List<Photo> photos = session.executeNativeQuery("select * from photo", Photo.class);
 
-`List<Photo> photos = session.executeNativeQuery("select * from photo p", Photo.class);`
+List<Photo> photos = session.executeNativeQuery("select * from photo p", Photo.class);
 
-`List<Photo> photos = session.executeNativeQuery("select * from photo p where p.id = 5", Photo.class);`
+List<Photo> photos = session.executeNativeQuery("select * from photo p where p.id = 5", Photo.class);
 
-`List<Photo> photos = session.executeNativeQuery("select * from photo p limit 1", Photo.class);`
+List<Photo> photos = session.executeNativeQuery("select * from photo p limit 1", Photo.class);
+```
 
 BiQL supports "select" queries with the following extensions: where, order by, limit, offset. To use this feature, you need to call the executeNativeQuery(String sqlString, Class<T> resultClass) method on an object of type Session, passing it a string with a BiQL query as the first parameter (for example, "select p from Person p where p.age > 30"), and an entity class as the second parameter (for example, Person.class).
 
 Code examples:
 
-`List<Photo> photos = session.executeBiQLQuery("from Photo", Photo.class);`
+```java 
+List<Photo> photos = session.executeBiQLQuery("from Photo", Photo.class);
 
-`List<Photo> photos = session.executeBiQLQuery("select p from Photo p", Photo.class);`
+List<Photo> photos = session.executeBiQLQuery("select p from Photo p", Photo.class);
 
-`List<Photo> photos = session.executeBiQLQuery("select p from Photo p where p.id in (1, 3, 5)", Photo.class);`
+List<Photo> photos = session.executeBiQLQuery("select p from Photo p where p.id in (1, 3, 5)", Photo.class);
 
-`List<Photo> photos = session.executeBiQLQuery("select p from Photo p in order by p.id desc", Photo.class);`
+List<Photo> photos = session.executeBiQLQuery("select p from Photo p in order by p.id desc", Photo.class);
+```
 
 'select p' can be omitted.
 

@@ -106,3 +106,13 @@ public class Person {
   ...
 }
 ```
+
+### FetchType
+Enumeration representing the different fetch types for entity associations.
+Uses as parameter in annotations @OneToMany and @ManyToOne.
+
+#### EAGER
+Specifies that the associated entity or collection should be eagerly fetched when the owning entity is fetched.
+
+#### LAZY
+Specifies that the associated entity or collection should be lazily fetched when the owning entity is fetched.

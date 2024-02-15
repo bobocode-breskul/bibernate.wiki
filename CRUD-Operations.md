@@ -20,3 +20,14 @@ Person person = session.findById(Person.class, 1L);
 ```java
 Person person = session.findById(Person.class, 1L, LockType.PESSIMISTIC_READ);
 ```
+
+### Update (session.mergeEntity)
+For merging the provided entity with the existing entity in the persistence context or database use the mergeEntity of objects of the Session class. The method takes as input the entity to be merged and returns the pdated managed entity. If the entity is already present in the persistence context, it copies the changed values from the provided entity to the existing entity. If the entity is not present in the persistence context, it attempts to find the entity in the database and copies the changed values from the provided entity to the found entity. If the entity is not found in the database, it persists a copy of the provided entity. Provided entity object never becomes managed.
+Example:
+```java
+Person person = new Person();
+person.setId(1L);
+person.setName("Biber")
+person.setAge(20)
+Person updatedPerson = session.mergeEntity(person);
+```

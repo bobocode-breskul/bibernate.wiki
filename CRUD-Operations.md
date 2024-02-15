@@ -32,6 +32,7 @@ person.setAge(20)
 Person updatedPerson = session.mergeEntity(person);
 ```
 
+### Delete (session.delete)
 To delete an entity from the database, use the delete method of objects of the Session class. The method takes the entity to be deleted as a parameter.
 In addition to being deleted from the database, the entity is also deleted from the context.
 Example:

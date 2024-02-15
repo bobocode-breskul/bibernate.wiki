@@ -6,11 +6,14 @@ Code examples:
 
 ```java 
 List<Photo> photos = session.executeNativeQuery("select * from photo", Photo.class);
-
+```
+```java
 List<Photo> photos = session.executeNativeQuery("select * from photo p", Photo.class);
-
+```
+```java
 List<Photo> photos = session.executeNativeQuery("select * from photo p where p.id = 5", Photo.class);
-
+```
+```java
 List<Photo> photos = session.executeNativeQuery("select * from photo p limit 1", Photo.class);
 ```
 
@@ -20,11 +23,14 @@ Code examples:
 
 ```java 
 List<Photo> photos = session.executeBiQLQuery("from Photo", Photo.class);
-
+```
+```java
 List<Photo> photos = session.executeBiQLQuery("select p from Photo p", Photo.class);
-
+```
+```java
 List<Photo> photos = session.executeBiQLQuery("select p from Photo p where p.id in (1, 3, 5)", Photo.class);
-
+```
+```java
 List<Photo> photos = session.executeBiQLQuery("select p from Photo p in order by p.id desc", Photo.class);
 ```
 

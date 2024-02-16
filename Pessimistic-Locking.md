@@ -17,10 +17,10 @@ Pessimistic locking is most appropriate in scenarios where the cost of a conflic
 Bibernate supports pessimistic locking through its API, allowing developers to lock entities explicitly to prevent concurrent modifications. Here's how to use pessimistic locking with Bibernate:
 
 1. **Locking an Entity:**
-   To lock an entity pessimistically, Bibernate provides a method in the `GenericDao`. You can specify the lock mode when retrieving an entity:
+   To lock an entity pessimistically, Bibernate provides a method in the `Session`. You can specify the lock mode when retrieving an entity:
 
    ```java
-   Entity entity = genericDao.findById(Entity.class, entityId, LockType.PESSIMISTIC_WRITE);
+   Entity entity = session.findById(Entity.class, entityId, LockType.PESSIMISTIC_WRITE);
    ```
 
    This example demonstrates how to obtain an entity with a pessimistic write lock, ensuring that no other transactions can modify the data until the current transaction is completed.

@@ -50,6 +50,36 @@ public class Person {
 }
 ```
 
+### `@OneToOne`
+The `@OneToOne` annotation is used to define a one-to-one relationship between two entities. It is a type of association in which one instance of an entity is associated with exactly one instance of another entity, and vice versa. Also it necessary to specify the `mappedBy` element must be used to specify the relationship field or property of the entity that is the owner of the relationship .
+
+#### Example:
+```java
+public class Person {
+  @Id
+  private Long id;
+
+  @Column(name = "first_name")
+  private String firstName;
+  @Column(name = "last_name")
+  private String lastName;
+
+  @OneToOne(mappedBy = "personAccount")
+  private Account account;
+}
+
+public class Account {
+  @Id
+  private Long id;
+
+  @Column(name = "nick_name")
+  private String nickName;
+
+  @OneToOne
+  private Person personAccount;
+}
+```
+
 ### `@OneToMany`
 Specifies a many-valued association with one-to-many multiplicity. If the collection is defined using generics to specify the element type, the associated target entity type need not be specified; otherwise, the target entity class must be specified. If the relationship is bidirectional, the `mappedBy` element must be used to specify the relationship field or property of the entity that is the owner of the relationship.
 

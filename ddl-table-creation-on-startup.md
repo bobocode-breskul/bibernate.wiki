@@ -12,3 +12,4 @@ Currently, this functionality correctly handles @OneToOne, @ManyToOne, and @OneT
 
 Handling the `@ManyToMany` relation is not yet realized.
 
+

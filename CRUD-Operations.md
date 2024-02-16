@@ -6,8 +6,8 @@ To store an entity in the database, use the `persist` method of objects of the `
 
 ```java
 Person person = new Person();
-person.setName("Biber")
-person.setAge(20)
+person.setName("Biber");
+person.setAge(20);
 session.persist(person);
 ```
 
@@ -33,8 +33,8 @@ For merging the provided entity with the existing entity in the persistence cont
 ```java
 Person person = new Person();
 person.setId(1L);
-person.setName("Biber")
-person.setAge(20)
+person.setName("Biber");
+person.setAge(20);
 Person updatedPerson = session.mergeEntity(person);
 ```
 
@@ -47,8 +47,8 @@ To delete an entity from the database, use the `delete` method of objects of the
 ```java
 Person person = a new Person();
 person.setId(1L);
-person.setName("Biber")
-person.setAge(20)
+person.setName("Biber");
+person.setAge(20);
 session.delete(person);
 ```
 

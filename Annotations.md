@@ -1,7 +1,3 @@
-Here is your text formatted with Markdown, including H2 and H3 level headings:
-
----
-
 ### `@Entity`
 Specifies that the class is an entity. This annotation is applied to the entity class.
 
